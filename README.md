@@ -2,8 +2,8 @@
 
 **Intern:** Awais Amjad  
 **Track:** SOC Analyst Internship (6 Weeks, 18 Tasks)  
-**Current Progress:** 5 / 18 Tasks Completed  
-**Total Score:** 50 / 50
+**Current Progress:** 6 / 18 Tasks Completed  
+**Total Score:** 60 / 60
 
 Hands-on SOC training covering log analysis, Windows & Linux monitoring, network traffic analysis, SIEM, phishing analysis, and incident response.
 
@@ -16,13 +16,12 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 | 1 | Task 3 | Lab Setup — VirtualBox + Kali/Ubuntu + Windows VM | 10/10 | [View PDF](./Week-01-Task-03-Lab-Setup.pdf) |
 | 2 | Task 4 | Linux Basics + Log Files (/var/log) | 10/10 | [View PDF](./Week-02-Task-04-Linux-Log-Files.pdf) |
 | 2 | Task 5 | Windows Logs & Event Viewer (Event IDs) | 10/10 | [View PDF](./Week-02-Task-05-Windows-Logs-Event-Viewer.pdf) |
-
+| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 10/10 | [View PDF](./Week-02-Task-06-Log-Analysis-Basics.pdf) |
 ## Upcoming Tasks
 
 | Week | Task | Topic | Status |
 | --- | --- | --- | --- |
-| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 🔄 In Progress |
-| 3 | Task 7 | Malware Types & Common Attacks | ⏳ Upcoming |
+| 3 | Task 7 | Malware Types & Common Attacks | 🔄 In Progress  |
 | 3 | Task 8 | Cyber Kill Chain + MITRE ATT&CK Intro | ⏳ Upcoming |
 | 3 | Task 9 | Network Traffic Analysis — Wireshark Basics | ⏳ Upcoming |
 | 4 | Task 10 | What is SIEM? + Install Splunk / Wazuh | ⏳ Upcoming |
@@ -42,6 +41,8 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 - Virtual lab setup: VirtualBox, Kali Linux, Windows VM
 - Linux log analysis: `/var/log`, `auth.log`, `grep`, `tail -f`
 - Windows Event Viewer: Event IDs 4624, 4625, 4688, 4720
+- Log analysis: Apache access logs, baseline vs anomaly, detecting scanning & SQL injection attempts
+  
 
 ## Tools & Platforms
 
@@ -50,6 +51,8 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 - Kali Linux
 - Windows Event Viewer
 - Linux Terminal
+- Apache2
+- Curl
 
 ## Connect With Me
 
