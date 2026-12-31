@@ -16,7 +16,7 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 | 1 | Task 3 | Lab Setup — VirtualBox + Kali/Ubuntu + Windows VM | 10/10 | [View PDF](./Week-01-Task-03-Lab-Setup.pdf) |
 | 2 | Task 4 | Linux Basics + Log Files (/var/log) | 10/10 | [View PDF](./Week-02-Task-04-Linux-Log-Files.pdf) |
 | 2 | Task 5 | Windows Logs & Event Viewer (Event IDs) | 10/10 | [View PDF](./Week-02-Task-05-Windows-Logs-Event-Viewer.pdf) |
-| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 10/10 | [View PDF](./Week-02-Task-06-Log-Analysis-Basics.pdf) |
+| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 10/10 | [View PDF](./Week-03-Task-07-Malware-Types-Common-Attacks.pdf) |
 ## Upcoming Tasks
 
 | Week | Task | Topic | Status |
@@ -42,7 +42,10 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 - Linux log analysis: `/var/log`, `auth.log`, `grep`, `tail -f`
 - Windows Event Viewer: Event IDs 4624, 4625, 4688, 4720
 - Log analysis: Apache access logs, baseline vs anomaly, detecting scanning & SQL injection attempts
-  
+- Malware types: Virus, Worm, Trojan, Ransomware, Spyware, Rootkit
+- Common attacks: Phishing, DoS, Brute Force, MITM, SQL Injection, XSS and their detection signs in logs
+- Vulnerability research: Searching CVEs on NVD and exploits on Exploit-DB, version disclosure
+
 
 ## Tools & Platforms
 
@@ -53,7 +56,8 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 - Linux Terminal
 - Apache2
 - Curl
-
+- NVD (National Vulnerability Database)
+- Exploit-DB
 ## Connect With Me
 
 - LinkedIn: www.linkedin.com/in/itsawaisamjad007
