@@ -2,8 +2,8 @@
 
 **Intern:** Awais Amjad  
 **Track:** SOC Analyst Internship (6 Weeks, 18 Tasks)  
-**Current Progress:** 6 / 18 Tasks Completed  
-**Total Score:** 60 / 60
+**Current Progress:** 07 / 18 Tasks Completed  
+**Total Score:** 70 / 70
 
 Hands-on SOC training covering log analysis, Windows & Linux monitoring, network traffic analysis, SIEM, phishing analysis, and incident response.
 
