@@ -16,9 +16,9 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 | 1 | Task 3 | Lab Setup — VirtualBox + Kali/Ubuntu + Windows VM | 10/10 | [View PDF](./Week-01-Task-03-Lab-Setup.pdf) |
 | 2 | Task 4 | Linux Basics + Log Files (/var/log) | 10/10 | [View PDF](./Week-02-Task-04-Linux-Log-Files.pdf) |
 | 2 | Task 5 | Windows Logs & Event Viewer (Event IDs) | 10/10 | [View PDF](./Week-02-Task-05-Windows-Logs-Event-Viewer.pdf) |
-| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 10/10 | [View PDF](./Week-02-Task-06-Log-Analysis-Basics) |
+| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 10/10 | [View PDF](./Week-02-Task-06-Log-Analysis-Basics.pdf) |
 | 3 | Task 7 | Malware Types & Common Attacks | 10/10 | [View PDF](./Week-03-Task-07-Malware-Types-Common-Attacks.pdf) |
-| 3 | Task 8 | Cyber Kill Chain + MITRE ATT&CK Intro | 10/10 | [View PDF](./Week-03-Task-08-Cyber-Kill-Chain-MITRE-ATT&K-Intro.pdf) |
+| 3 | Task 8 | Cyber Kill Chain + MITRE ATT&CK Intro | 10/10 | [View PDF](./Week-03-Task-08-Cyber-Kill-Chain-MITRE-ATT&CK-Intro.pdf ) |
 ## Upcoming Tasks
 
 | Week | Task | Topic | Status |
