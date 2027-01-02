@@ -16,14 +16,15 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 | 1 | Task 3 | Lab Setup — VirtualBox + Kali/Ubuntu + Windows VM | 10/10 | [View PDF](./Week-01-Task-03-Lab-Setup.pdf) |
 | 2 | Task 4 | Linux Basics + Log Files (/var/log) | 10/10 | [View PDF](./Week-02-Task-04-Linux-Log-Files.pdf) |
 | 2 | Task 5 | Windows Logs & Event Viewer (Event IDs) | 10/10 | [View PDF](./Week-02-Task-05-Windows-Logs-Event-Viewer.pdf) |
-| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 10/10 | [View PDF](./Week-03-Task-07-Malware-Types-Common-Attacks.pdf) |
+| 2 | Task 6 | Understanding Logs & Log Analysis Basics | 10/10 | [View PDF](./Week-02-Task-06-Log-Analysis-Basics) |
+| 3 | Task 7 | Malware Types & Common Attacks | 10/10 | [View PDF](./Week-03-Task-07-Malware-Types-Common-Attacks.pdf) |
+| 3 | Task 8 | Cyber Kill Chain + MITRE ATT&CK Intro | 10/10 | [View PDF](./Week-03-Task-08-Cyber-Kill-Chain-MITRE-ATT&K-Intro.pdf) |
 ## Upcoming Tasks
 
 | Week | Task | Topic | Status |
 | --- | --- | --- | --- |
-| 3 | Task 7 | Malware Types & Common Attacks | 🔄 In Progress  |
-| 3 | Task 8 | Cyber Kill Chain + MITRE ATT&CK Intro | ⏳ Upcoming |
-| 3 | Task 9 | Network Traffic Analysis — Wireshark Basics | ⏳ Upcoming |
+
+| 3 | Task 9 | Network Traffic Analysis — Wireshark Basics | 🔄 In Progress  |
 | 4 | Task 10 | What is SIEM? + Install Splunk / Wazuh | ⏳ Upcoming |
 | 4 | Task 11 | Ingest Logs into SIEM + Basic Searches | ⏳ Upcoming |
 | 4 | Task 12 | SIEM Dashboards & Alerts | ⏳ Upcoming |
@@ -45,7 +46,8 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 - Malware types: Virus, Worm, Trojan, Ransomware, Spyware, Rootkit
 - Common attacks: Phishing, DoS, Brute Force, MITM, SQL Injection, XSS and their detection signs in logs
 - Vulnerability research: Searching CVEs on NVD and exploits on Exploit-DB, version disclosure
-
+- Cyber Kill Chain: 7 stages and what a SOC analyst can see at each stage
+- MITRE ATT&CK: 15 Tactics, Techniques & Sub-techniques, mapping attacks like T1110 Brute Force and ransomware chain (T1598, T1566.001, T1547.001, T1071, T1486)
 
 ## Tools & Platforms
 
@@ -58,6 +60,8 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 - Curl
 - NVD (National Vulnerability Database)
 - Exploit-DB
+- MITRE ATT&CK (attack.mitre.org)
+
 ## Connect With Me
 
 - LinkedIn: www.linkedin.com/in/itsawaisamjad007
