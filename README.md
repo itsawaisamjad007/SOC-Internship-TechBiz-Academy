@@ -23,8 +23,7 @@ Hands-on SOC training covering log analysis, Windows & Linux monitoring, network
 
 | Week | Task | Topic | Status |
 | --- | --- | --- | --- |
-
-| 3 | Task 9 | Network Traffic Analysis — Wireshark Basics | 🔄 In Progress  |
+| 3 | Task 9 | Network Traffic Analysis — Wireshark Basics | 🔄 In Progress |
 | 4 | Task 10 | What is SIEM? + Install Splunk / Wazuh | ⏳ Upcoming |
 | 4 | Task 11 | Ingest Logs into SIEM + Basic Searches | ⏳ Upcoming |
 | 4 | Task 12 | SIEM Dashboards & Alerts | ⏳ Upcoming |
